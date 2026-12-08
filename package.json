@@ -1,6 +1,6 @@
 {
   "name": "r-json",
-  "version": "1.3.2",
+  "version": "1.3.3",
   "description": "A small module to read JSON files.",
   "main": "lib/index.js",
   "directories": {
