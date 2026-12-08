@@ -2,13 +2,33 @@
 
 You can see below the API reference of this module.
 
-### `rJson(path, callback)`
+### `stripComments(str)` <sup><small><kbd>function</kbd></small></sup>
+
+Removes line (`//`) and block comments from a JSON string (e.g. `tsconfig.json`), leaving comment-like sequences inside strings untouched.
+
+#### Params
+- **String** `str`: The JSON content.
+
+#### Return
+- **String** The JSON content without comments.
+
+### `parse(str)` <sup><small><kbd>function</kbd></small></sup>
+
+Parses JSON content, ignoring comments.
+
+#### Params
+- **String** `str`: The JSON content.
+
+#### Return
+- **Object** The parsed value.
+
+### `rJson(path, callback)` <sup><small><kbd>function</kbd></small></sup>
 
 #### Params
 - **String** `path`: The JSON file path.
 - **Function** `callback`: An optional callback. If not passed, the function will run in sync mode.
 
-### `rJson_default(path, def_value, w_json_options, callback)`
+### `rJson_default(path, def_value, w_json_options, callback)` <sup><small><kbd>function</kbd></small></sup>
 
 If there is some error in reading the JSON file, this would overwrite the file with the default
      value and return the same.
